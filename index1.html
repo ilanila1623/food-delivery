@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Food Delivery</title>
+    <link rel="stylesheet" href="style 1.css">
+</head>
+<body>
+
+<header>
+    <h1>🍽️ FoodExpress</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Menu</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>NON VEG STALL</h2>
+    <p>freshLY delivered to your home</p>
+    <button>Order Now</button>
+</section>
+
+<section class="menu">
+    <h2>Our Items</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="badge">🔥 Popular</div>
+            <div class="price">₹150</div>
+            <div class="overlay">CHICKEN BIRIYANI</div>
+            
+            
+            <h3>CHICKEN BIRIYANI</h3>
+            <button>Order</button>
+        </div>
+
+        <div class="card">
+            <div class="badge">🔥 Popular</div>
+            <div class="price">₹200</div>
+            <div class="overlay">MUTTON BIRIYANI</div>
+
+           
+            <h3>MUTTON BIRIYANI</h3>
+            <button>Order</button>
+        </div>
+
+        <div class="card">
+            <div class="badge">🔥 Popular</div>
+            <div class="price">₹120</div>
+            <div class="overlay">CHILLI CHICKEN</div>
+
+            
+            <h3>CHILLI CHICKEN</h3>
+            <button>Order</button>
+        </div>
+
+        <div class="card">
+            <div class="badge">🔥 Popular</div>
+            <div class="price">₹500</div>
+            <div class="overlay">CHICKEN FULL MEAL</div>
+
+            
+            <h3>CHICKEN FULL MEAL</h3>
+            <button>Order</button>
+        </div>
+
+        <div class="card">
+            <div class="badge">🔥 Popular</div>
+            <div class="price">₹800</div>
+            <div class="overlay">MUTTON FULL MEAL</div>
+
+            
+            <h3>MUTTON FULL</h3>
+            <button>Order</button>
+        </div>
+
+    </div>
+</section>
+
+
+<div class="chat-icon" onclick="toggleChat()">
+    💬
+</div>
+
+
+<div class="chat-popup" id="chatPopup">
+    <div class="chat-header">
+        Chat Support
+        <span onclick="toggleChat()">✖</span>
+    </div>
+
+    <div class="chat-body">
+        <p>Hello 👋</p>
+        <p>How can I help you?</p>
+    </div>
+
+    <div class="chat-input">
+        <input type="text" placeholder="Type...">
+        <button>Send</button>
+    </div>
+</div>
+
+<script>
+function toggleChat() {
+    const chat = document.getElementById("chatPopup");
+    chat.classList.toggle("show");
+}
+</script>
+
+<footer>
+    <p>© 2026 FoodExpress</p>
+</footer>
+
+</body>
+</html>
